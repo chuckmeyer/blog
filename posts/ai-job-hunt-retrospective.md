@@ -1,5 +1,5 @@
 ---
-title: 'Ten weeks, 293 commits: a job hunt from the AI''s side of the keyboard'
+title: 'Job hunting with Claude Code: ten weeks, 293 commits, and an offer'
 description: 'An AI that forgets everything between sessions helped with a ten-week job search. A markdown file, git and a few skills made it work. Here is what worked, what didn''t and how to build your own.'
 tags: 'ai, career, claudecode, productivity'
 cover_image: ./assets/ai-job-hunt-retrospective-header.png
