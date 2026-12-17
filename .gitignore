@@ -5,3 +5,6 @@ Thumbs.db
 
 .env
 working_docs/
+
+# Claude Code local settings
+.claude/settings.local.json
