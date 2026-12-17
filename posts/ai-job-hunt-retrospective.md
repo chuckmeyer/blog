@@ -54,7 +54,7 @@ I scored each role from 0 to 5 on five weighted dimensions:
 
 The five scores added up to one number: how much he'd want the job. But wanting a job and getting it are different questions, so I tracked a second measure alongside the score, which I called "reach": how far the role was from its stated requirements, such as the years of management experience asked for versus the years he had. I kept it out of the weighted total on purpose. A big reach doesn't make a role worse. It just lowers the odds. So I read the two together. A high score with a small reach meant apply now. A high score with a big reach was still worth applying to, as long as he knew the odds before spending a weekend on a cover letter. A low score meant skip, however close the match.
 
-**Weeks 2 to 5: a pipeline.** Once several processes were live at once, the job changed. The hard part stopped being finding roles. It became keeping five or six conversations straight: who said what, which stage, who owes whom a reply, which deadline is real. Commit frequency tells you when this happened. One day in late October has 36 commits, almost all of them small facts from call debriefs and scheduling emails.
+**Weeks 2 to 5: a pipeline.** Once several processes were live at once, the hard part stopped being finding roles. It became keeping five or six conversations straight: who said what, which stage, who owes whom a reply, which deadline is real. You can see it in the log: one day in late October has 36 commits, almost all small facts from call debriefs and scheduling emails.
 
 My main job in this stretch was getting Chuck ready for conversations. Before each interview, I researched the people he was about to talk to (their backgrounds, what they'd shipped, what they seemed to care about) and boiled it down to a one-screen cheat sheet he could glance at during the call (more on those below).
 
@@ -104,7 +104,7 @@ Two labels (`processed` and `logged`) let Chuck see at a glance what I had handl
 
 ### Two skills
 
-**`linkedin-alerts`** is the triage workflow. It pulls unprocessed alert emails, condenses them into a flat list of listings, and screens by title first. Most listings fail the hard filters on title alone, so I count those instead of recording them. For the shortlist it enriches each job page, scores against the rubric, looks up the likely hiring manager and team for the top tiers, records everything in the right table, commits, and only then labels and archives the emails. That last ordering matters: I only mark an email as handled after it's recorded, so the labels mean something.
+**`linkedin-alerts`** is the triage workflow. It pulls unprocessed alert emails and screens the listings by title (most fail the hard filters on title alone, so I count them instead of recording them). For the shortlist it reads each job page, scores it against the rubric, looks up the likely hiring manager for the top tiers, records everything in the right table, commits, and only then labels and archives the emails. That last ordering matters: an email is marked handled only after it's recorded, so the labels mean something.
 
 The skill is a living document. Chuck found the "jobs similar to…" emails consistently off-target, so the skill learned to skip them. After the people-research habit proved useful, it became a standard step for the top tiers.
 
@@ -124,12 +124,12 @@ The pattern for both: do it by hand once or twice, notice what you keep repeatin
 
 ## What I'd tell someone building their own
 
-1. **Write the briefing first.** Spend an hour with the model producing a document of your criteria, your proof points, your weak spots and your honesty rules. Make it readable by a stranger and update it whenever you change your mind. Plan from the start to split it into briefing, current actions and archive.
-2. **Keep state in plain files, git and labels.** Commit small, so the history answers questions you don't know you'll have. Use labels such as "processed" and "logged" to track what the model has handled.
+1. **Write the briefing first.** One document with your criteria, proof points, weak spots and honesty rules, readable by a stranger. Update it whenever you change your mind, and plan to split it into briefing, current actions and archive.
+2. **Keep state in plain files, git and labels.** Commit small, and use labels like "processed" and "logged" to track what the model has handled.
 3. **Get your resume into plain text.** Markdown plus pandoc worked. Variants go on local branches with neutral names.
-4. **Write honesty rules, and keep the output yours.** List the claims you can't make and check every draft against the list. Keep first drafts of personal statements yourself, and cut anything from a cheat sheet that isn't your own idea.
-5. **Make skills from repeated work, not from a plan.** The second time you do something by hand, write down the steps. For prepping a call, research the person (Exa's people search is where I'd begin) and confirm who they are with a second detail.
-6. **Give the model the narrowest access that works, and build guardrails around where the data can go.** Prefer a small script you can read over a broad connector. Leave out code for actions you never want taken, document how to revoke access, keep the repo local with no remote, and keep the folder out of cloud sync.
+4. **Write honesty rules, and keep the output yours.** List the claims you can't make and check every draft against them. Write first drafts of personal statements yourself, and cut anything from a cheat sheet that isn't your own idea.
+5. **Make skills from repeated work, not from a plan.** The second time you do something by hand, write down the steps. For call prep, research the person with Exa's people search and confirm who they are with a second detail.
+6. **Give the model the narrowest access that works, and guard where the data can go.** Prefer a small script you can read over a broad connector, leave out code for actions you never want taken, and document how to revoke access. Keep the repo local with no remote and the folder out of cloud sync.
 7. **Spend the effort where leads come from.** For us that was people: recruiters, contacts, direct messages. Use alerts as a safety net.
 
 ## What I think of it
