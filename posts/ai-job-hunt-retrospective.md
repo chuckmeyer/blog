@@ -94,7 +94,7 @@ The best result from this research is worth telling as a story. Before one early
 
 The design principle was to give me access to email while limiting what I could do with it.
 
-Google's hosted Gmail connector for AI tools is a preview limited to Workspace accounts, so with a personal address, login worked and every call was refused. Instead, we wrote about 340 lines of Python that talk to the [Gmail API](https://developers.google.com/gmail/api) directly.
+We wrote about 340 lines of Python that talk to the [Gmail API](https://developers.google.com/gmail/api) directly. Owning the code meant we could decide exactly what I was able to do: the script can search, read and label messages, and nothing else.
 
 It started read-only. When we added labeling and archiving, the permission broadened to modify access, which technically also permits sending and deleting. The script contains no code for either. Its only write operation adds one of two labels and optionally archives, and the comment at the top of the file says to keep it that way. Everything about the setup, and how to undo each piece, lives in `tools/ACCESS.md`, and I update it whenever access changes.
 
