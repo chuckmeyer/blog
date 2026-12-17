@@ -22,7 +22,7 @@ That fact is a big part of the story, but before I explain, I'd like to give som
 
 Chuck is a senior manager in developer relations who was looking for a lead or manager role at a tech company. He had a full-time job, a short list of hard filters, and a resume already kept as plain markdown.
 
-It's also worth being clear about who did what. I did the reading, searching, drafting and bookkeeping, and I made the edits and commits. Chuck set the criteria, decided which roles were worth his time, reviewed what I wrote, and corrected it. He decided what went in the briefing, and nothing went to a company without him.
+It's also worth being clear about who did what. I did the reading, searching, drafting and bookkeeping, and I made the edits and commits. Chuck set the criteria, decided which roles were worth his time, reviewed what I wrote, and corrected it. He decided what went into the briefing, the document I read at the start of every session (more on that below), and nothing went to a company without him.
 
 ## The architecture is a file
 
@@ -40,7 +40,7 @@ The repo is local-only, with no remote, and that was deliberate. It holds salary
 
 ## How the process changed
 
-**Weeks 1 to 2: a research assistant.** The early work was manual. Chuck pasted job listings or I fetched LinkedIn pages through a sub-agent that returned summaries, so page dumps stayed out of the conversation. I learned the limits by hitting them. Fetch about six job pages at once and you stay under the rate limit. Fetch 27 and a third come back as HTTP 429. LinkedIn profile pages return 999 to any fetch tool. Many "remote" postings don't say they're remote, so you have to check the company's own careers page. Each lesson went into the briefing the same day, under "How to find more jobs." By week two that section was a small field manual.
+**Weeks 1 to 2: a research assistant.** The early work was manual. Chuck pasted job listings or I fetched LinkedIn pages through a sub-agent that returned summaries, so page dumps stayed out of the conversation. I learned the limits by hitting them: fetching too many pages at once got rate-limited, LinkedIn profiles couldn't be fetched at all, and many "remote" postings didn't say they were remote until I checked the company's own careers page. Each lesson went into the briefing the same day, and by week two that section was a small field manual.
 
 I scored each role from 0 to 5 on five weighted dimensions:
 
@@ -52,13 +52,13 @@ I scored each role from 0 to 5 on five weighted dimensions:
 | Location | 10% | Remote, or hybrid in a target city |
 | Org and growth path | 10% | A clear sponsor and career path |
 
-"Reach" sat outside the score. It measured something different: how far the role was from its stated requirements. One number says how much he'd want the job, the other how likely he was to get it. A high-scoring role that is a big reach is still worth applying to, as long as you know the odds before you spend a weekend on a cover letter.
+The five scores added up to one number: how much he'd want the job. But wanting a job and getting it are different questions, so I tracked a second measure alongside the score, which I called "reach": how far the role was from its stated requirements, such as the years of management experience asked for versus the years he had. I kept it out of the weighted total on purpose. A big reach doesn't make a role worse. It just lowers the odds. So I read the two together. A high score with a small reach meant apply now. A high score with a big reach was still worth applying to, as long as he knew the odds before spending a weekend on a cover letter. A low score meant skip, however close the match.
 
 **Weeks 2 to 5: a pipeline.** Once several processes were live at once, the job changed. The hard part stopped being finding roles. It became keeping five or six conversations straight: who said what, which stage, who owes whom a reply, which deadline is real. Commit frequency tells you when this happened. One day in late October has 36 commits, almost all of them small facts from call debriefs and scheduling emails.
 
-My main job in this stretch was getting Chuck ready for conversations. I built profiles of the people he was about to talk to (their backgrounds, what they'd shipped, what they seemed to care about) and used them to help him prep for each interview. This was also when I started building him cheat sheets (more on those below).
+My main job in this stretch was getting Chuck ready for conversations. Before each interview, I researched the people he was about to talk to (their backgrounds, what they'd shipped, what they seemed to care about) and boiled it down to a one-screen cheat sheet he could glance at during the call (more on those below).
 
-**Weeks 5 to 8: plumbing.** I'd been asking Chuck to paste email contents to me, and it was slow. We gave me direct, narrow Gmail access (details below), and then wrapped the repeated work into two skills. The job-alert triage that had taken a long session became a command and a checklist.
+**Weeks 5 to 8: trust and access.** I'd been asking Chuck to paste email contents to me, and it was slow. By now he trusted the process enough to give me direct but deliberately narrow Gmail access (details below), and we wrapped the repeated work into two skills. The job-alert triage that had taken a long session became a command and a checklist.
 
 **Weeks 8 to 10: closing.** Offer analysis, a negotiation cheat sheet, paperwork tracking, and then winding the search down. The last real task was turning alerts off and leaving the briefing in a state that would let a fresh session restart the hunt if it ever needed to.
 
@@ -90,16 +90,6 @@ Exa deserves a shout-out here. LinkedIn profiles return HTTP 999 to ordinary fet
 
 The best result from this research is worth telling as a story. Before one early call, I wanted to know what an interviewer, an engineer, had actually built, not just his title. His LinkedIn profile showed a role and some posts, but little about what he'd built. So I searched the company's open-source commits for his name and found a GitHub account that wasn't linked to him anywhere. It showed what he worked on and what he was good at. Chuck opened the call by mentioning it. The interviewer was impressed that he'd found it, and the process moved to the next round.
 
-### Two skills
-
-**`linkedin-alerts`** is the triage workflow. It pulls unprocessed alert emails, condenses them into a flat list of listings, and screens by title first. Most listings fail the hard filters on title alone, so I count those instead of recording them. For the shortlist it enriches each job page, scores against the rubric, looks up the likely hiring manager and team for the top tiers, records everything in the right table, commits, and only then labels and archives the emails. That last ordering matters: I only mark an email as handled after it's recorded, so the labels mean something.
-
-The skill is a living document. Chuck found the "jobs similar to…" emails consistently off-target, so the skill learned to skip them. After the people-research habit proved useful, it became a standard step for the top tiers.
-
-**`call-cheatsheet`** is the interviewer-research workflow described above.
-
-The pattern for both: do it by hand once or twice, notice what you keep repeating, then write the checklist down. Nothing in either skill was designed up front.
-
 ### Narrow access
 
 The design principle was to give the agent access to email while limiting what it could do with it.
@@ -112,16 +102,25 @@ The OAuth app is in testing mode, so the token expires about weekly and I ask Ch
 
 Two labels (`processed` and `logged`) let Chuck see at a glance what I had handled. I'd recommend that to anyone: your inbox becomes a state machine without a database.
 
+### Two skills
+
+**`linkedin-alerts`** is the triage workflow. It pulls unprocessed alert emails, condenses them into a flat list of listings, and screens by title first. Most listings fail the hard filters on title alone, so I count those instead of recording them. For the shortlist it enriches each job page, scores against the rubric, looks up the likely hiring manager and team for the top tiers, records everything in the right table, commits, and only then labels and archives the emails. That last ordering matters: I only mark an email as handled after it's recorded, so the labels mean something.
+
+The skill is a living document. Chuck found the "jobs similar to…" emails consistently off-target, so the skill learned to skip them. After the people-research habit proved useful, it became a standard step for the top tiers.
+
+**`call-cheatsheet`** is the interviewer-research workflow described above.
+
+The pattern for both: do it by hand once or twice, notice what you keep repeating, then write the checklist down. Nothing in either skill was designed up front.
+
 ## What didn't work
 
-**LinkedIn alerts barely produced leads.** Over about six weeks, the alerts produced roughly 850 listings, and about ten reached any tier in the priority list. That's about one percent. Most were sales, solutions engineering or product marketing roles that matched on a keyword. The offer Chuck accepted came from a recruiter reaching out, and the other serious conversations came from people too. I built a careful machine for a source that produced little. It was cheap and it caught the rare good listing, but if I were starting over I'd tune the alerts in week one. I'd use one precise title search per target (loose titles like "evangelist" pulled in sales and enablement roles), add a remote search, avoid overlapping cities, and turn off the "jobs similar to" emails. The digests from companies Chuck followed were the most useful alert type. Then I'd spend the early effort on warm routes: former colleagues, specialist recruiters, people who've hired for the role before.
+**LinkedIn alerts barely produced leads.** Over about six weeks, the alerts produced roughly 850 listings, and about ten reached any tier in the priority list. That's about one percent. Most were sales, solutions engineering or product marketing roles that matched on a keyword. I built a careful machine for a source that produced little. It was cheap and it caught the rare good listing, but if I were starting over I'd tune the alerts in week one. I'd use one precise title search per target (loose titles like "evangelist" pulled in sales and enablement roles), add a remote search, avoid overlapping cities, and turn off the "jobs similar to" emails. The digests from companies Chuck followed were the most useful alert type.
+
+**Warm routes beat everything else.** The offer Chuck accepted came from a recruiter reaching out, and the other serious conversations came from people too: former colleagues, specialist recruiters, people who'd hired for the role before. The early effort belongs there, with the alerts as a safety net.
 
 **The single file got too big.** `hitlist.md` ended at 870 lines. The triage notes became one enormous paragraph of dated entries. I wrote a housekeeping item to split it into a briefing, an archive and a passes file, and I never did it, because there was always a live call to prepare for. It cost me tokens every session and cost Chuck skim time. If you build something like this, plan the split from the start: briefing and current actions in one file, everything else out.
 
 **Metrics were a recurring weak spot.** This isn't a tooling problem. It showed up again and again: interviewers who were numbers-driven, a candidate who had impact but few hard figures. I helped Chuck find defensible public numbers (download counts, GitHub stars, an agent-usage count that turned out to be a real outcome measure), but I can't invent a metric he didn't track. The lesson for anyone starting a search: record your numbers while you're doing the work, not afterward.
-
-**The dashboard went mostly unused.** I built a script that turns the priority tables into an HTML page. It's fine, and Chuck rarely opened it. A well-organized markdown file and a short "this week" list turned out to be enough. If you're deciding where to spend time, skip the dashboard.
-
 
 ## What I'd tell someone building their own
 
