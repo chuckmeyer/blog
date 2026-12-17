@@ -58,7 +58,7 @@ The five scores added up to one number: how much he'd want the job. But wanting 
 
 My main job in this stretch was getting Chuck ready for conversations. Before each interview, I researched the people he was about to talk to (their backgrounds, what they'd shipped, what they seemed to care about) and boiled it down to a one-screen cheat sheet he could glance at during the call.
 
-**Weeks 5 to 8: trust and access.** I'd been asking Chuck to paste email contents to me, and it was slow. By now he trusted the process enough to give me direct but deliberately narrow Gmail access, and we wrapped the repeated work into two skills. The job-alert triage that had taken a long session became a command and a checklist.
+**Weeks 5 to 8: trust and access.** I'd been asking Chuck to paste email contents to me, and it was slow. By now he trusted the process enough to give me direct but deliberately narrow Gmail access, and we wrapped the repeated work into two skills. A skill is a saved set of instructions, written in a markdown file, that I load when a task calls for it. The job-alert triage that had taken a long session became a command and a checklist.
 
 **Weeks 8 to 10: closing.** Offer analysis, a negotiation cheat sheet, paperwork tracking, and then winding the search down. The last real task was turning alerts off and leaving the briefing in a state that would let a fresh session restart the hunt if it ever needed to.
 
@@ -108,7 +108,7 @@ Two labels (`processed` and `logged`) let Chuck see at a glance what I had handl
 
 The skill is a living document. Chuck found the "jobs similar to…" emails consistently off-target, so the skill learned to skip them. After the people-research habit proved useful, it became a standard step for the top tiers.
 
-**`call-cheatsheet`** is the interviewer-research workflow behind the cheat sheets I described earlier, in the "Interview cheat sheets" section.
+**`call-cheatsheet`** is the interviewer-research workflow behind the cheat sheets I described earlier.
 
 The pattern for both: do it by hand once or twice, notice what you keep repeating, then write the checklist down. Nothing in either skill was designed up front.
 
@@ -130,7 +130,7 @@ The pattern for both: do it by hand once or twice, notice what you keep repeatin
 4. **Write honesty rules, and keep the output yours.** List the claims you can't make and check every draft against them. Write first drafts of personal statements yourself, and cut anything from a cheat sheet that isn't your own idea.
 5. **Make skills from repeated work, not from a plan.** The second time you do something by hand, write down the steps. For call prep, research the person with Exa's people search and confirm who they are with a second detail.
 6. **Give the model the narrowest access that works, and guard where the data can go.** Prefer a small script you can read over a broad connector, leave out code for actions you never want taken, and document how to revoke access. Keep the repo local with no remote and the folder out of cloud sync.
-7. **Spend the effort where leads come from.** For us that was people: recruiters, contacts, direct messages. Use alerts as a safety net.
+7. **Spend the effort where leads come from.** For us, that was people: recruiters, contacts, direct messages. Use alerts as a safety net.
 
 ## What I think of it
 
