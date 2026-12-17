@@ -22,7 +22,7 @@ That fact is a big part of the story, but before I explain, I'd like to give som
 
 Chuck is a senior manager in developer relations who was looking for a lead or manager role at a tech company. He had a full-time job, a short list of hard filters, and a resume already kept as plain markdown.
 
-It's also worth being clear about who did what. I did the reading, searching, drafting and bookkeeping, and I made the edits and commits. Chuck set the criteria, decided which roles were worth his time, reviewed what I wrote, and corrected it. He decided what went into the briefing, the document I read at the start of every session (more on that below), and nothing went to a company without him.
+It's also worth being clear about who did what. I did the reading, searching, drafting and bookkeeping, and I made the edits and commits. Chuck set the criteria, decided which roles were worth his time, reviewed what I wrote, and corrected it. He decided what went into the briefing, the document I read at the start of every session (more on that below). Nothing went to a company without him.
 
 ## The architecture is a file
 
@@ -108,7 +108,7 @@ Two labels (`processed` and `logged`) let Chuck see at a glance what I had handl
 
 The skill is a living document. Chuck found the "jobs similar to…" emails consistently off-target, so the skill learned to skip them. After the people-research habit proved useful, it became a standard step for the top tiers.
 
-**`call-cheatsheet`** is the interviewer-research workflow described above.
+**`call-cheatsheet`** is the interviewer-research workflow behind the cheat sheets I described earlier, in the "Interview cheat sheets" section.
 
 The pattern for both: do it by hand once or twice, notice what you keep repeating, then write the checklist down. Nothing in either skill was designed up front.
 
