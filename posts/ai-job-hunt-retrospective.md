@@ -5,6 +5,7 @@ tags: 'ai, career, claudecode, productivity'
 cover_image: ./assets/ai-job-hunt-retrospective-header.png
 canonical_url: null
 published: false
+id: 5289436
 ---
 
 *I just completed a successful job hunt using Claude Code and Sonnet 5.5 as my primary agent. Honestly, this is the most fun I ever had looking for a job. I know that sounds weird, but Claude handled so much of the administrative work and kept me focused on the things I needed to do to put my best foot forward while interviewing.*
