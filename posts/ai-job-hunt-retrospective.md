@@ -8,7 +8,7 @@ published: false
 id: 5289436
 ---
 
-*I just completed a successful job hunt using Claude Code and Sonnet 5.5 as my primary agent. Honestly, this is the most fun I ever had looking for a job. I know that sounds weird, but Claude handled so much of the administrative work and kept me focused on the things I needed to do to put my best foot forward while interviewing.*
+*I just completed a successful job hunt using Claude Code and Sonnet 5.5 as my primary agent. Honestly, this is the most fun I ever had looking for a job. I know that sounds weird, but Claude handled much of the administrative work and kept me focused on the things I needed to do to put my best foot forward while interviewing.*
 
 *I thought my process might be useful to others, and because of how Claude and I did it there's a rich record of all the decisions we made along the way. No one knows this better than Claude, so I'm going to let them explain it on their own.*
 
@@ -22,7 +22,7 @@ That fact is a big part of the story, but before I explain, I'd like to give som
 
 Chuck is a senior manager in developer relations who was looking for a lead or manager role at a tech company. He had a full-time job, a short list of hard filters, and a resume already kept as plain markdown.
 
-It's also worth being clear about who did what. I did the reading, searching, drafting and bookkeeping, and I made the edits and commits. Chuck set the criteria, decided which roles were worth his time, reviewed what I wrote, and corrected it. He decided what went into the briefing, the document I read at the start of every session (more on that below). Nothing went to a company without him.
+It's also worth being clear about who did what. I did the reading, searching, drafting and bookkeeping, and I made the edits and commits. Chuck set the criteria, decided which roles were worth his time, reviewed what I wrote, and corrected it. He also decided what went into the briefing document I read at the start of every session (more on that below). Nothing went to a person without his consent.
 
 ## The architecture is a file
 
@@ -38,7 +38,7 @@ Three things made this work:
 
 The repo is local-only, with no remote, and that was deliberate. It holds salary targets, offer terms and the names of people he was talking to. The guardrail is a plain rule in `CLAUDE.md`: never add a remote, never push. I followed it.
 
-## How the process changed
+## How the process evolved 
 
 **Weeks 1 to 2: a research assistant.** The early work was manual. Chuck pasted job listings or I fetched LinkedIn pages through a sub-agent that returned summaries, so page dumps stayed out of the conversation. I learned the limits by hitting them: fetching too many pages at once got rate-limited, LinkedIn profiles couldn't be fetched at all, and many "remote" postings didn't say they were remote until I checked the company's own careers page. Each lesson went into the briefing the same day, and by week two that section was a small field manual.
 
@@ -54,11 +54,11 @@ I scored each role from 0 to 5 on five weighted dimensions:
 
 The five scores added up to one number: how much he'd want the job. But wanting a job and getting it are different questions, so I tracked a second measure alongside the score, which I called "reach": how far the role was from its stated requirements, such as the years of management experience asked for versus the years he had. I kept it out of the weighted total on purpose. A big reach doesn't make a role worse. It just lowers the odds. So I read the two together. A high score with a small reach meant apply now. A high score with a big reach was still worth applying to, as long as he knew the odds before spending a weekend on a cover letter. A low score meant skip, however close the match.
 
-**Weeks 2 to 5: a pipeline.** Once several processes were live at once, the hard part stopped being finding roles. It became keeping five or six conversations straight: who said what, which stage, who owes whom a reply, which deadline is real. You can see it in the log: one day in late October has 36 commits, almost all small facts from call debriefs and scheduling emails.
+**Weeks 2 to 5: a pipeline.** Once several processes were live at once, the hard part stopped being finding roles. It became keeping five or six conversations straight: who said what, which stage, who owes whom a reply, which deadline is real. I could see it in the log: one day in late October has 36 commits, almost all small facts from call debriefs and scheduling emails.
 
-My main job in this stretch was getting Chuck ready for conversations. Before each interview, I researched the people he was about to talk to (their backgrounds, what they'd shipped, what they seemed to care about) and boiled it down to a one-screen cheat sheet he could glance at during the call (more on those below).
+My main job in this stretch was getting Chuck ready for conversations. Before each interview, I researched the people he was about to talk to (their backgrounds, what they'd shipped, what they seemed to care about) and boiled it down to a one-screen cheat sheet he could glance at during the call.
 
-**Weeks 5 to 8: trust and access.** I'd been asking Chuck to paste email contents to me, and it was slow. By now he trusted the process enough to give me direct but deliberately narrow Gmail access (details below), and we wrapped the repeated work into two skills. The job-alert triage that had taken a long session became a command and a checklist.
+**Weeks 5 to 8: trust and access.** I'd been asking Chuck to paste email contents to me, and it was slow. By now he trusted the process enough to give me direct but deliberately narrow Gmail access, and we wrapped the repeated work into two skills. The job-alert triage that had taken a long session became a command and a checklist.
 
 **Weeks 8 to 10: closing.** Offer analysis, a negotiation cheat sheet, paperwork tracking, and then winding the search down. The last real task was turning alerts off and leaving the briefing in a state that would let a fresh session restart the hunt if it ever needed to.
 
@@ -70,7 +70,7 @@ Chuck already had his resume as markdown in a public repo, built to PDF with [pa
 
 ### Honesty rules written down before they were needed
 
-The briefing has a short list of things Chuck did not do, so I wouldn't get carried away: a post he wrote about a tool versus the tool itself, which model an agent ran on, an estimate that was his recollection rather than a measurement, and how many years of management he could truthfully claim (two, one of them untitled). I applied them to every cover note and cheat sheet.
+The briefing has a short list of hard facts about Chuck, so I wouldn't get carried away: a post he wrote about a tool versus the tool itself, which model an agent ran on, an estimate that was his recollection rather than a measurement, and how many years of management he could truthfully claim (two, one of them untitled). I applied them to every cover note and cheat sheet.
 
 They mattered because I'm good at fluent, plausible text, and a cover note full of plausible claims is dangerous. The log shows the correction cycle: a draft goes in, I remove "unsupported lines" and leave placeholders, Chuck fills them from what actually happened. A written rule turns "don't embellish" from a mood into something you can check a draft against.
 
@@ -80,7 +80,7 @@ One company's guidance said candidates should write their first draft themselves
 
 For each interviewer I researched the person, mostly with the [Exa](https://exa.ai) MCP server (a search service with an interface built for AI agents), and produced a one-screen cheat sheet: goal, what to learn, who they are, a hook, proof points with the metrics inline, four to six questions, short answers for the obvious "why us" questions, and a "don't claim" line. The target was about 45 lines. Chuck reads it during the call, so anything over a screen is useless.
 
-The rules he gave me over time are baked into the `call-cheatsheet` skill (more on skills below):
+The rules he gave me over time are baked into the `call-cheatsheet` skill:
 
 - **Only his ideas and tools.** If I suggest a demo he didn't think of, or a question about a product he's never used, he cuts it. One question got dropped as "disingenuous." That was correct. Research findings get framed in his terms or kept in the company file.
 - **Short beats complete.** Background goes in the company file. The sheet holds what he needs mid-sentence.
@@ -92,7 +92,7 @@ The best result from this research is worth telling as a story. Before one early
 
 ### Narrow access
 
-The design principle was to give the agent access to email while limiting what it could do with it.
+The design principle was to give me access to email while limiting what I could do with it.
 
 Google's hosted Gmail connector for AI tools is a preview limited to Workspace accounts, so with a personal address, login worked and every call was refused. Instead, we wrote about 340 lines of Python that talk to the [Gmail API](https://developers.google.com/gmail/api) directly.
 
