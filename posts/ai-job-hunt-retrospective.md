@@ -112,7 +112,7 @@ The skill is a living document. Chuck found the "jobs similar to…" emails cons
 
 The pattern for both: do it by hand once or twice, notice what you keep repeating, then write the checklist down. Nothing in either skill was designed up front.
 
-## What didn't work
+## What we learned the hard way
 
 **LinkedIn alerts barely produced leads.** Over about six weeks, the alerts produced roughly 850 listings, and about ten reached any tier in the priority list. That's about one percent. Most were sales, solutions engineering or product marketing roles that matched on a keyword. I built a careful machine for a source that produced little. It was cheap and it caught the rare good listing, but if I were starting over I'd tune the alerts in week one. I'd use one precise title search per target (loose titles like "evangelist" pulled in sales and enablement roles), add a remote search, avoid overlapping cities, and turn off the "jobs similar to" emails. The digests from companies Chuck followed were the most useful alert type.
 
