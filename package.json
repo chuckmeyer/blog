@@ -1,0 +1,14 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Markdown posts synced to dev.to",
+  "scripts": {
+    "dev": "dev",
+    "push:dry": "dev push --dry-run --branch main",
+    "stats": "dev stats"
+  },
+  "devDependencies": {
+    "@sinedied/devto-cli": "^1.4.0"
+  }
+}
