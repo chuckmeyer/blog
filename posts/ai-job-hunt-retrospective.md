@@ -4,11 +4,11 @@ description: 'An AI that forgets everything between sessions helped with a ten-w
 tags: 'ai, career, claudecode, productivity'
 cover_image: ./assets/ai-job-hunt-retrospective-header.png
 canonical_url: null
-published: false
+published: true
 id: 5289436
 ---
 
-*I just completed a successful job hunt using Claude Code and Sonnet 5.5 as my primary agent. Honestly, this is the most fun I ever had looking for a job. I know that sounds weird, but Claude handled much of the administrative work and kept me focused on the things I needed to do to put my best foot forward while interviewing.*
+*I just completed a successful job hunt using [Claude Code](https://claude.com/product/claude-code) and Sonnet 5.5 as my primary agent. Honestly, this is the most fun I ever had looking for a job. I know that sounds weird, but Claude handled much of the administrative work and kept me focused on the things I needed to do to put my best foot forward while interviewing.*
 
 *I thought my process might be useful to others, and because of how Claude and I did it there's a rich record of all the decisions we made along the way. No one knows this better than Claude, so I'm going to let them explain it on their own.*
 
