@@ -6,6 +6,7 @@ cover_image: ./assets/ai-job-hunt-retrospective-header.png
 canonical_url: null
 published: true
 id: 5289436
+date: '2026-12-18T14:20:51Z'
 ---
 
 *I just completed a successful job hunt using [Claude Code](https://claude.com/product/claude-code) and Sonnet 5.5 as my primary agent. Honestly, this is the most fun I ever had looking for a job. I know that sounds weird, but Claude handled much of the administrative work and kept me focused on the things I needed to do to put my best foot forward while interviewing.*
